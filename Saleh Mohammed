@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>الموقع الشخصي | صالح محمد</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<header>
+
+<div class="logo">صالح محمد</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#home">الرئيسية</a></li>
+
+<li><a href="#about">من أنا</a></li>
+
+<li><a href="#skills">المهارات</a></li>
+
+<li><a href="#contact">تواصل معي</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h1>أهلاً بكم في موقعي الشخصي</h1>
+
+<p>مرحباً، أنا <span>صالح محمد</span>، طالب في الصف الثاني ثانوي وشغوف بالتقنية والبرمجة.</p>
+
+<a href="#about" class="btn">اكتشف المزيد</a>
+
+</div>
+
+</section>
+
+
+
+<section id="about" class="about-section">
+
+<h2>من أنا</h2>
+
+<div class="about-container">
+
+<p>أنا طالب في المرحلة الثانوية، أدرس في الفصل الدراسي الثاني مادة المهارات الرقمية. أهتم بتعلم تقنيات الويب الحديثة وتطوير مهاراتي الرقمية لمواكبة رؤية المملكة 2030 في التحول الرقمي.</p>
+
+</div>
+
+</section>
+
+
+
+<section id="skills" class="skills-section">
+
+<h2>مهاراتي الرقمية</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+
+<h3>تطوير الويب</h3>
+
+<p>إتقان أساسيات HTML5 و CSS3 لتصميم صفحات ويب متناسقة.</p>
+
+</div>
+
+<div class="skill-card">
+
+<h3>المهارات الرقمية</h3>
+
+<p>التعامل مع البرامج المكتبية، وتحليل البيانات بذكاء.</p>
+
+</div>
+
+<div class="skill-card">
+
+<h3>حل المشكلات</h3>
+
+<p>التفكير المنطقي والبرمجي لحل المشكلات التقنية المختلفة.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="contact" class="contact-section">
+
+<h2>تواصل معي</h2>
+
+<p>إذا كان لديك أي استفسار أو ترغب في التعاون معي، يسعدني تواصلك.</p>
+
+<form class="contact-form" onsubmit="event.preventDefault(); alert('تم إرسال رسالتك بنجاح! شكراً لك.');">
+
+<input type="text" placeholder="الاسم الكامل" required>
+
+<input type="email" placeholder="البريد الإلكتروني" required>
+
+<textarea placeholder="نص الرسالة" rows="5" required></textarea>
+
+<button type="submit" class="btn">إرسال الرسالة</button>
+
+</form>
+
+</section>
+
+
+
+<footer>
+
+<p>حقوق النشر © 2026 | تم التطوير بواسطة صالح محمد</p>
+
+</footer>
+
+
+
+</body>
+
+</html>
+
+
+
